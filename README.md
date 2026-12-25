@@ -1,0 +1,1 @@
+SQL profiling query for email header tables piped via stdin that computes per-column null density and formats baseline deltas as unified diff rows.
